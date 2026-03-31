@@ -1,0 +1,15 @@
+type: plugin4
+name: gif-recorder
+displayName: GIF Recorder
+version: 1.0.0
+author: Yohan Baillet
+supportPageUrl: mailto:yohanbaillet@gmail.com
+homePageUrl: https://github.com/yohanbaillet/gif-recorder-plugin
+backgroundColor: "#FF1a1a2e"
+foregroundColor: "#FFe94560"
+textColor: "#FFFFFFFF"
+minimumLoupedeckVersion: 6.1
+
+pluginType: remote
+pluginRuntime: nodejs
+entryPoint: index.js
